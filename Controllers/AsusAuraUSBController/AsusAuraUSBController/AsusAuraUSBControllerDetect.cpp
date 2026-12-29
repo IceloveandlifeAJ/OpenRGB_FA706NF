@@ -161,3 +161,4 @@ REGISTER_HID_DETECTOR   ("ASUS Aura Motherboard",   DetectAsusAuraUSBMotherboard
 |  OTHER                                                    |
 \*---------------------------------------------------------*/
 REGISTER_HID_DETECTOR    ("ASUS ROG AURA Terminal", DetectAsusAuraUSBTerminal,      AURA_USB_VID, AURA_TERMINAL_PID);
+REGISTER_HID_DETECTOR_PU("ASUS TUF GAMING A17 FA706NF",   DetectAsusAuraUSBTUFKeyboard,  0x0B05, 0x19B6, 0xFF59, 0x0001);
